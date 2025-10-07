@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="green_50">#E0F2F1</color>
+    <color name="green_100">#B2DFDB</color>
+    <color name="green_300">#80CBC5</color>
+    <color name="green_400">#26A69B</color>
+    <color name="green_200">#4DB6AC</color>
+    <color name="green_500">#009688</color>
+    <color name="green_700">#00695C</color>
+    <color name="gray_100">#fafafa</color>
+    <color name="gray_300">#EEEEEE</color>
+    <color name="gray_200">#f5f5f5</color>
+    <color name="gray_400">#BDBDBD</color>
+    <color name="teal_200">#005175</color>
+    <color name="teal_700">#00292E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#001F3F</color>
+    <color name="blue_200">#006080</color>
+    <color name="blue_700">#004C66</color>
+    <color name="blue_500">#007D99</color>
+    <color name="tarjetas">#DDE8FA</color>
+    <color name="principal">#F8465C</color>
+    <color name="secundario">#F86275</color>
+    <color name="terciario">#FAB5BE</color>
+    <color name="btn_nav">#F8465C</color>
+
+
+</resources>
